@@ -1,0 +1,1910 @@
+Actual_Cuisine,Predicted_Cuisine,Prediction_Correct
+North Indian,Pizza,False
+Other,North Indian,False
+Thai,North Indian,False
+North Indian,South Indian,False
+Asian,French,False
+Ice Cream,Ice Cream,True
+North Indian,South Indian,False
+Finger Food,Seafood,False
+Ice Cream,North Indian,False
+Chinese,Ice Cream,False
+Bakery,South Indian,False
+Raw Meats,Raw Meats,True
+North Indian,Bakery,False
+Cafe,Desserts,False
+Continental,American,False
+North Indian,Thai,False
+North Indian,North Indian,True
+Cafe,Bakery,False
+Bakery,Bakery,True
+Fast Food,Burger,False
+Pizza,American,False
+Chinese,Lebanese,False
+Chinese,Chinese,True
+Bakery,Raw Meats,False
+North Indian,North Indian,True
+North Indian,Continental,False
+Beverages,Ice Cream,False
+North Indian,Street Food,False
+Fast Food,Chinese,False
+North Indian,Continental,False
+South Indian,South Indian,True
+American,Tibetan,False
+North Indian,Chinese,False
+North Indian,Mughlai,False
+North Indian,Continental,False
+Bakery,Fast Food,False
+Mithai,Mithai,True
+Chinese,Raw Meats,False
+European,French,False
+Ice Cream,Bakery,False
+Raw Meats,Raw Meats,True
+Bakery,Healthy Food,False
+Bakery,Beverages,False
+Chinese,Asian,False
+Healthy Food,Chinese,False
+Bakery,North Indian,False
+Desserts,South Indian,False
+North Indian,Fast Food,False
+North Indian,Healthy Food,False
+European,Modern Indian,False
+American,Lebanese,False
+North Indian,Italian,False
+North Indian,Mithai,False
+Fast Food,Street Food,False
+North Indian,North Indian,True
+Indian,Indian,True
+North Indian,Bakery,False
+American,Burger,False
+Other,Cafe,False
+Continental,Mughlai,False
+Continental,Fast Food,False
+North Indian,Chinese,False
+Mughlai,Raw Meats,False
+North Indian,North Indian,True
+Chinese,French,False
+Burger,American,False
+North Indian,Chinese,False
+Chinese,Cafe,False
+Chinese,North Indian,False
+Cafe,Cafe,True
+Cafe,North Indian,False
+North Indian,Indian,False
+Italian,International,False
+South Indian,Cafe,False
+Cafe,North Indian,False
+Fast Food,Fast Food,True
+Mithai,Mithai,True
+North Indian,Street Food,False
+Ice Cream,Ice Cream,True
+Desserts,Ice Cream,False
+North Indian,Street Food,False
+American,Fast Food,False
+Cafe,Cafe,True
+Chinese,Continental,False
+North Indian,Bakery,False
+Chinese,Ice Cream,False
+North Indian,Ice Cream,False
+Street Food,Street Food,True
+North Indian,Biryani,False
+Fast Food,Chinese,False
+Chinese,Fast Food,False
+Cafe,Pizza,False
+Bakery,Burger,False
+Pizza,Continental,False
+Bakery,American,False
+Cafe,Chinese,False
+North Indian,North Indian,True
+Bakery,Burger,False
+Bakery,North Indian,False
+Raw Meats,Raw Meats,True
+Italian,North Indian,False
+North Indian,Biryani,False
+North Indian,North Indian,True
+Fast Food,Bakery,False
+Fast Food,North Indian,False
+Burger,Cafe,False
+Other,Ice Cream,False
+Beverages,Chinese,False
+North Indian,Continental,False
+North Indian,American,False
+Cafe,Bakery,False
+American,European,False
+Cafe,Cafe,True
+Bakery,Cafe,False
+Street Food,Street Food,True
+North Indian,European,False
+North Indian,North Indian,True
+Chinese,Bakery,False
+North Indian,Fast Food,False
+Pizza,BBQ,False
+Pizza,Japanese,False
+North Indian,North Indian,True
+Cafe,Raw Meats,False
+Chinese,Japanese,False
+North Indian,Raw Meats,False
+Chinese,BBQ,False
+North Indian,North Indian,True
+South Indian,South Indian,True
+Chinese,Street Food,False
+Burger,American,False
+Beverages,Mithai,False
+Ice Cream,North Indian,False
+Bakery,North Indian,False
+Cafe,Pizza,False
+North Indian,North Indian,True
+Fast Food,South Indian,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Kerala,North Indian,False
+North Indian,Fast Food,False
+North Indian,North Indian,True
+Chinese,Italian,False
+North Indian,Cafe,False
+Cafe,Continental,False
+Chinese,Street Food,False
+North Indian,Beverages,False
+North Indian,Asian,False
+North Indian,North Indian,True
+North Indian,Mithai,False
+North Indian,Ice Cream,False
+Fast Food,Beverages,False
+North Indian,Chinese,False
+Cafe,Cafe,True
+Other,American,False
+North Indian,Fast Food,False
+Biryani,Cafe,False
+North Indian,European,False
+North Indian,Ice Cream,False
+Chinese,North Indian,False
+North Indian,Mughlai,False
+North Indian,Chinese,False
+Other,American,False
+Finger Food,Mediterranean,False
+North Indian,Cafe,False
+Fast Food,Fast Food,True
+Cafe,Fast Food,False
+Bakery,Street Food,False
+North Indian,Desserts,False
+North Indian,Mughlai,False
+North Indian,North Indian,True
+American,Finger Food,False
+Italian,Indian,False
+South Indian,Chinese,False
+Finger Food,Mughlai,False
+North Indian,Bakery,False
+Pizza,Mughlai,False
+Pizza,Continental,False
+Chinese,North Indian,False
+North Indian,Pizza,False
+Continental,Fast Food,False
+Healthy Food,Bakery,False
+Bakery,Beverages,False
+North Indian,South Indian,False
+North Indian,North Indian,True
+North Indian,Bakery,False
+North Indian,Italian,False
+American,Pizza,False
+Mughlai,Mughlai,True
+North Indian,Bakery,False
+Italian,Goan,False
+North Indian,American,False
+Cafe,Cafe,True
+Mughlai,Continental,False
+North Indian,North Indian,True
+South Indian,Chinese,False
+South Indian,Beverages,False
+North Indian,Healthy Food,False
+Bakery,Mughlai,False
+Chinese,Hyderabadi,False
+North Indian,North Indian,True
+Cafe,Bakery,False
+Seafood,Seafood,True
+North Indian,Pizza,False
+Bakery,Cafe,False
+Chinese,Chinese,True
+North Indian,Bakery,False
+Mughlai,North Indian,False
+Cafe,North Indian,False
+North Indian,Cafe,False
+Chinese,Asian,False
+Chinese,Fast Food,False
+American,British,False
+North Indian,Ice Cream,False
+Burger,Lebanese,False
+Fast Food,Fast Food,True
+Chinese,North Indian,False
+Fast Food,Street Food,False
+South Indian,Raw Meats,False
+North Indian,Chinese,False
+Ice Cream,Ice Cream,True
+North Indian,Continental,False
+North Indian,Fast Food,False
+Pizza,Japanese,False
+North Indian,North Indian,True
+American,BBQ,False
+Street Food,Ice Cream,False
+South Indian,Mughlai,False
+Indian,Indian,True
+North Indian,North Indian,True
+Ice Cream,South Indian,False
+Italian,Lebanese,False
+Other,European,False
+North Indian,Bakery,False
+North Indian,North Indian,True
+Burger,Ice Cream,False
+Cafe,Chinese,False
+Pizza,Cafe,False
+Cafe,Asian,False
+Bakery,Ice Cream,False
+North Indian,Street Food,False
+Pizza,Pizza,True
+British,Indian,False
+North Indian,Raw Meats,False
+Chinese,North Indian,False
+North Indian,North Indian,True
+Burger,Mughlai,False
+North Indian,North Indian,True
+Fast Food,Street Food,False
+North Indian,American,False
+North Indian,North Indian,True
+Mithai,Desserts,False
+Juices,Bakery,False
+Cafe,North Indian,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+North Indian,North Indian,True
+Italian,European,False
+American,North Indian,False
+Italian,Italian,True
+Desserts,South Indian,False
+North Indian,Bakery,False
+Chinese,Japanese,False
+Chinese,Mughlai,False
+Cafe,Mughlai,False
+Mughlai,Bakery,False
+North Indian,Hyderabadi,False
+North Indian,North Indian,True
+Fast Food,Chinese,False
+Cafe,Cafe,True
+Burger,Cafe,False
+Beverages,Fast Food,False
+Continental,Japanese,False
+Chinese,Bakery,False
+Biryani,Ice Cream,False
+North Indian,North Indian,True
+North Indian,Mexican,False
+North Indian,Continental,False
+North Indian,North Indian,True
+North Indian,Ice Cream,False
+Chinese,Tibetan,False
+North Indian,Continental,False
+Chinese,Healthy Food,False
+Fast Food,Fast Food,True
+Cafe,Cafe,True
+Bakery,Bakery,True
+Ice Cream,North Indian,False
+North Indian,Fast Food,False
+Chinese,Raw Meats,False
+Pizza,American,False
+North Indian,North Indian,True
+Other,Cafe,False
+Italian,Mughlai,False
+Bakery,Fast Food,False
+Street Food,South Indian,False
+Chinese,Italian,False
+Chinese,Kerala,False
+European,Asian,False
+Continental,Continental,True
+North Indian,European,False
+Bakery,North Indian,False
+North Indian,Continental,False
+North Indian,Fast Food,False
+Chinese,Chinese,True
+North Indian,North Indian,True
+Pizza,Cafe,False
+Raw Meats,Raw Meats,True
+Mithai,Street Food,False
+Cafe,Cafe,True
+North Indian,Chinese,False
+Indian,Indian,True
+Continental,North Indian,False
+Fast Food,Ice Cream,False
+Mithai,Mithai,True
+North Indian,Fast Food,False
+Cafe,American,False
+North Indian,Ice Cream,False
+Burger,Cafe,False
+North Indian,North Indian,True
+Raw Meats,Pizza,False
+Fast Food,Chinese,False
+Chinese,Tibetan,False
+Fast Food,Desserts,False
+North Indian,Cafe,False
+Japanese,Italian,False
+Chinese,Healthy Food,False
+Other,American,False
+Cafe,American,False
+Mithai,Bakery,False
+Burger,Burger,True
+Other,Indian,False
+North Indian,North Indian,True
+Chinese,Ice Cream,False
+Fast Food,Desserts,False
+North Indian,Bakery,False
+Fast Food,Fast Food,True
+Ice Cream,Ice Cream,True
+North Indian,Goan,False
+North Indian,Chinese,False
+North Indian,North Indian,True
+Italian,American,False
+North Indian,North Indian,True
+Bakery,Mithai,False
+North Indian,Ice Cream,False
+North Indian,Other,False
+Chinese,Ice Cream,False
+North Indian,South Indian,False
+Mithai,Ice Cream,False
+North Indian,Continental,False
+North Indian,Continental,False
+Fast Food,Raw Meats,False
+American,Healthy Food,False
+Cafe,Cafe,True
+North Indian,Fast Food,False
+Continental,Finger Food,False
+Street Food,Mithai,False
+Ice Cream,Desserts,False
+Mithai,Mithai,True
+Continental,Continental,True
+Bakery,Ice Cream,False
+Seafood,European,False
+Mithai,Mithai,True
+Cafe,Cafe,True
+North Indian,Italian,False
+North Indian,Italian,False
+Japanese,Other,False
+Fast Food,Mughlai,False
+Cafe,Cafe,True
+Fast Food,Mithai,False
+Chinese,Finger Food,False
+North Indian,Mughlai,False
+Mughlai,Chinese,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+North Indian,Chinese,False
+Asian,Continental,False
+Ice Cream,Ice Cream,True
+Street Food,Cafe,False
+Pizza,Cafe,False
+Fast Food,Cafe,False
+North Indian,Beverages,False
+North Indian,Biryani,False
+South Indian,American,False
+Bengali,Bengali,True
+Raw Meats,Raw Meats,True
+North Indian,Mithai,False
+Fast Food,North Indian,False
+Continental,Mediterranean,False
+North Indian,North Indian,True
+North Indian,Finger Food,False
+North Indian,American,False
+Fast Food,Pizza,False
+North Indian,North Indian,True
+North Indian,Cafe,False
+Mithai,Ice Cream,False
+Mithai,Mithai,True
+Burger,Ice Cream,False
+Cafe,Chinese,False
+North Indian,North Indian,True
+Cafe,Pizza,False
+Desserts,Ice Cream,False
+Italian,Brazilian,False
+North Indian,Ice Cream,False
+North Indian,South Indian,False
+Mithai,Mithai,True
+North Indian,Mexican,False
+South Indian,Chinese,False
+Cafe,North Indian,False
+Other,Pizza,False
+Cafe,Japanese,False
+Other,Other,True
+North Indian,Finger Food,False
+Fast Food,American,False
+Chinese,Bakery,False
+Cafe,Beverages,False
+North Indian,Bengali,False
+North Indian,Burger,False
+North Indian,Italian,False
+Italian,North Indian,False
+Fast Food,North Indian,False
+Italian,Finger Food,False
+North Indian,South Indian,False
+Fast Food,American,False
+European,Seafood,False
+Continental,Continental,True
+North Indian,North Indian,True
+Desserts,Fast Food,False
+Ice Cream,Fast Food,False
+Thai,Mexican,False
+Cafe,Bakery,False
+Pizza,Continental,False
+Cafe,Fast Food,False
+Finger Food,Finger Food,True
+North Indian,Ice Cream,False
+Chinese,Raw Meats,False
+Chinese,Fast Food,False
+Continental,South Indian,False
+North Indian,North Indian,True
+North Indian,Continental,False
+North Indian,Fast Food,False
+Chinese,North Indian,False
+North Indian,North Indian,True
+Other,Indian,False
+Japanese,Continental,False
+North Indian,Fast Food,False
+North Indian,Pizza,False
+North Indian,North Indian,True
+French,French,True
+American,Fast Food,False
+Japanese,Seafood,False
+Biryani,Fast Food,False
+Bakery,Ice Cream,False
+Chinese,North Indian,False
+Desserts,Ice Cream,False
+North Indian,Mithai,False
+Mughlai,Japanese,False
+Ice Cream,Thai,False
+Street Food,Mithai,False
+Street Food,Ice Cream,False
+Finger Food,North Indian,False
+North Indian,North Indian,True
+Italian,Mexican,False
+Bakery,Chinese,False
+Fast Food,Continental,False
+North Indian,Mexican,False
+Finger Food,Modern Indian,False
+North Indian,Italian,False
+North Indian,Chinese,False
+Bakery,American,False
+Fast Food,Fast Food,True
+Asian,Tibetan,False
+Chinese,Chinese,True
+Seafood,French,False
+Indian,American,False
+Bengali,Fast Food,False
+North Indian,Seafood,False
+Desserts,Desserts,True
+American,Breakfast,False
+Other,Mughlai,False
+North Indian,Mughlai,False
+Finger Food,Finger Food,True
+North Indian,Chinese,False
+North Indian,Ice Cream,False
+Chinese,Mughlai,False
+Street Food,Bakery,False
+Cafe,Ice Cream,False
+Chinese,Hyderabadi,False
+North Indian,Fast Food,False
+Mughlai,American,False
+Cafe,Cafe,True
+North Indian,North Indian,True
+South Indian,Ice Cream,False
+North Indian,Healthy Food,False
+North Indian,Mughlai,False
+Fast Food,Ice Cream,False
+Lebanese,North Indian,False
+North Indian,Fast Food,False
+Mughlai,North Indian,False
+American,Asian,False
+Chinese,Raw Meats,False
+Breakfast,International,False
+Mughlai,Chinese,False
+Ice Cream,Mexican,False
+North Indian,South Indian,False
+Ice Cream,Bakery,False
+Fast Food,Ice Cream,False
+Pizza,Pizza,True
+North Indian,North Indian,True
+North Indian,North Indian,True
+South Indian,Raw Meats,False
+North Indian,Healthy Food,False
+Mithai,Chinese,False
+Raw Meats,Fast Food,False
+Pizza,Asian,False
+North Indian,North Indian,True
+Chinese,Hyderabadi,False
+Chinese,Fast Food,False
+Fast Food,Mithai,False
+Chinese,Mughlai,False
+Fast Food,Street Food,False
+Ice Cream,Fast Food,False
+Bakery,North Indian,False
+Bakery,Bakery,True
+Street Food,Ice Cream,False
+Cafe,Finger Food,False
+Chinese,Beverages,False
+Biryani,Fast Food,False
+North Indian,Cafe,False
+North Indian,Chinese,False
+North Indian,Chinese,False
+Beverages,Fast Food,False
+Healthy Food,North Indian,False
+Continental,Burger,False
+North Indian,Cafe,False
+Bakery,Cafe,False
+Bakery,Bakery,True
+North Indian,Kashmiri,False
+North Indian,Ice Cream,False
+Desserts,Street Food,False
+North Indian,Fast Food,False
+Fast Food,Fast Food,True
+Bakery,Chinese,False
+North Indian,Fast Food,False
+Fast Food,North Indian,False
+Bakery,Desserts,False
+Street Food,Street Food,True
+Cafe,North Indian,False
+North Indian,Biryani,False
+Chinese,Fast Food,False
+Raw Meats,South Indian,False
+North Indian,Beverages,False
+North Indian,Fast Food,False
+North Indian,Pizza,False
+Italian,Japanese,False
+American,Cafe,False
+Desserts,Desserts,True
+Italian,European,False
+Chinese,North Indian,False
+Mediterranean,Seafood,False
+Raw Meats,Chinese,False
+Chinese,Cafe,False
+Cafe,Cafe,True
+North Indian,Biryani,False
+Pizza,North Indian,False
+Bakery,Bakery,True
+North Indian,North Indian,True
+Bakery,Tea,False
+North Indian,Bakery,False
+Desserts,Desserts,True
+North Indian,North Indian,True
+Fast Food,Chinese,False
+Continental,Japanese,False
+Mughlai,Chinese,False
+South Indian,Chinese,False
+Seafood,Hyderabadi,False
+International,Breakfast,False
+Bakery,Lebanese,False
+Bakery,Fast Food,False
+Cafe,Asian,False
+North Indian,Street Food,False
+North Indian,Cafe,False
+North Indian,Bakery,False
+North Indian,North Indian,True
+North Indian,Mughlai,False
+Fast Food,Raw Meats,False
+North Indian,Continental,False
+North Indian,North Indian,True
+Cafe,Mughlai,False
+Fast Food,Beverages,False
+North Indian,American,False
+Mughlai,Raw Meats,False
+Mediterranean,European,False
+North Indian,Fast Food,False
+Mughlai,North Indian,False
+Chinese,Raw Meats,False
+North Indian,North Indian,True
+Chinese,Sushi,False
+North Indian,Pizza,False
+Italian,Mexican,False
+International,Indian,False
+North Indian,American,False
+Bakery,Bakery,True
+Bakery,Pizza,False
+North Indian,North Indian,True
+Mughlai,Bakery,False
+Street Food,Bakery,False
+Biryani,Bakery,False
+Chinese,Chinese,True
+Fast Food,Mithai,False
+North Indian,Cafe,False
+Chinese,Fast Food,False
+Healthy Food,Italian,False
+North Indian,Bakery,False
+Cafe,Pizza,False
+Bakery,Bakery,True
+Mithai,Fast Food,False
+Chinese,Italian,False
+North Indian,Fast Food,False
+Fast Food,North Indian,False
+Pizza,Cafe,False
+North Indian,North Indian,True
+Pizza,Pizza,True
+Finger Food,North Indian,False
+North Indian,North Indian,True
+North Indian,Mughlai,False
+North Indian,Ice Cream,False
+Finger Food,Finger Food,True
+Mughlai,Pizza,False
+European,Steak,False
+Mughlai,Biryani,False
+Continental,Continental,True
+Pizza,Mughlai,False
+Fast Food,Raw Meats,False
+North Indian,Thai,False
+Other,French,False
+North Indian,Pizza,False
+Fast Food,Mithai,False
+Fast Food,Bakery,False
+Ice Cream,Bakery,False
+Chinese,Chinese,True
+Fast Food,Fast Food,True
+North Indian,Mughlai,False
+North Indian,North Indian,True
+North Indian,Asian,False
+Chinese,North Indian,False
+Biryani,North Indian,False
+Burger,Indian,False
+Mughlai,Bakery,False
+Pizza,Cafe,False
+North Indian,North Indian,True
+Asian,Italian,False
+North Indian,Bakery,False
+North Indian,American,False
+Pizza,Pizza,True
+European,Italian,False
+North Indian,North Indian,True
+Desserts,Desserts,True
+Ice Cream,Ice Cream,True
+North Indian,South Indian,False
+North Indian,Bakery,False
+North Indian,North Indian,True
+Fast Food,Street Food,False
+North Indian,Ice Cream,False
+North Indian,Tibetan,False
+North Indian,Mughlai,False
+Bakery,Mithai,False
+North Indian,Chinese,False
+Ice Cream,Beverages,False
+North Indian,Fast Food,False
+Italian,European,False
+Biryani,Cafe,False
+Burger,Bakery,False
+Italian,European,False
+North Indian,Bakery,False
+North Indian,Pizza,False
+American,North Indian,False
+North Indian,Italian,False
+North Indian,Biryani,False
+Seafood,Seafood,True
+Pizza,Ice Cream,False
+North Indian,North Indian,True
+Chinese,Chinese,True
+Breakfast,Mexican,False
+Mughlai,Mithai,False
+Ice Cream,North Indian,False
+North Indian,North Indian,True
+Bakery,Cafe,False
+Other,Kebab,False
+Cafe,Italian,False
+North Indian,Mithai,False
+Chinese,Bakery,False
+North Indian,Mithai,False
+Mithai,Street Food,False
+Fast Food,Bakery,False
+Other,Finger Food,False
+North Indian,Mughlai,False
+Fast Food,Bakery,False
+North Indian,Finger Food,False
+Chinese,Cafe,False
+North Indian,Lebanese,False
+Street Food,Street Food,True
+North Indian,North Indian,True
+Breakfast,Breakfast,True
+American,International,False
+North Indian,Finger Food,False
+Indian,Lebanese,False
+Other,Continental,False
+North Indian,North Indian,True
+North Indian,Street Food,False
+Bakery,Lebanese,False
+North Indian,Mughlai,False
+North Indian,Bakery,False
+Burger,BBQ,False
+Chinese,North Indian,False
+North Indian,Cafe,False
+Chinese,Thai,False
+North Indian,Continental,False
+Cafe,Chinese,False
+Modern Indian,Modern Indian,True
+North Indian,Mithai,False
+Japanese,French,False
+Tibetan,North Indian,False
+Other,Finger Food,False
+North Indian,South Indian,False
+Finger Food,Japanese,False
+North Indian,Desserts,False
+Bakery,Street Food,False
+North Indian,Juices,False
+Kashmiri,North Indian,False
+Cafe,Juices,False
+Chinese,North Indian,False
+Other,Breakfast,False
+Mughlai,Cafe,False
+Bakery,Bakery,True
+North Indian,Chinese,False
+Chinese,Mithai,False
+American,Mexican,False
+Bakery,Healthy Food,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+American,Japanese,False
+North Indian,North Indian,True
+Bakery,Burger,False
+North Indian,South Indian,False
+North Indian,North Indian,True
+North Indian,Fast Food,False
+Mithai,Ice Cream,False
+North Indian,Continental,False
+Mithai,Street Food,False
+North Indian,Finger Food,False
+Fast Food,Cafe,False
+North Indian,North Indian,True
+Chinese,Ice Cream,False
+Cafe,Asian,False
+Street Food,Raw Meats,False
+North Indian,North Indian,True
+South Indian,North Indian,False
+Bakery,Ice Cream,False
+Bakery,North Indian,False
+North Indian,North Indian,True
+Other,BBQ,False
+Bakery,Juices,False
+Kashmiri,Bakery,False
+Chinese,North Indian,False
+Biryani,Italian,False
+Asian,Breakfast,False
+North Indian,Pizza,False
+Beverages,Ice Cream,False
+Ice Cream,Desserts,False
+Street Food,Mithai,False
+Mughlai,Street Food,False
+Italian,Mediterranean,False
+Italian,South Indian,False
+Mughlai,Bakery,False
+Fast Food,Pizza,False
+American,Steak,False
+North Indian,North Indian,True
+Other,Mexican,False
+Chinese,Mughlai,False
+Chinese,Other,False
+Bakery,Bakery,True
+Ice Cream,Desserts,False
+Chinese,Mexican,False
+Cafe,Thai,False
+North Indian,North Indian,True
+Sushi,Brazilian,False
+Tea,Tea,True
+Street Food,Street Food,True
+Chinese,Chinese,True
+North Indian,Fast Food,False
+Bakery,Healthy Food,False
+North Indian,North Indian,True
+North Indian,European,False
+North Indian,North Indian,True
+Pizza,Cafe,False
+Bakery,North Indian,False
+North Indian,North Indian,True
+Tea,Tea,True
+North Indian,Mughlai,False
+American,Desserts,False
+North Indian,Street Food,False
+North Indian,North Indian,True
+Chinese,Healthy Food,False
+American,Italian,False
+Seafood,Steak,False
+North Indian,North Indian,True
+North Indian,Chinese,False
+American,French,False
+Street Food,Street Food,True
+Chinese,Street Food,False
+North Indian,Thai,False
+Street Food,Mithai,False
+Tibetan,Continental,False
+Desserts,Beverages,False
+Fast Food,Fast Food,True
+Asian,BBQ,False
+North Indian,Bakery,False
+Chinese,Continental,False
+North Indian,Mughlai,False
+Bengali,North Indian,False
+Chinese,South Indian,False
+Chinese,Cafe,False
+European,Mediterranean,False
+North Indian,American,False
+North Indian,North Indian,True
+Other,Burger,False
+North Indian,North Indian,True
+Fast Food,Beverages,False
+Cafe,Ice Cream,False
+Continental,North Indian,False
+North Indian,Finger Food,False
+North Indian,Biryani,False
+Raw Meats,North Indian,False
+Chinese,Biryani,False
+North Indian,North Indian,True
+Finger Food,Thai,False
+North Indian,North Indian,True
+South Indian,Chinese,False
+North Indian,Cafe,False
+Indian,Indian,True
+Fast Food,Hyderabadi,False
+Cafe,North Indian,False
+North Indian,North Indian,True
+Pizza,Pizza,True
+Mughlai,Continental,False
+South Indian,Bakery,False
+Mithai,Cafe,False
+North Indian,Fast Food,False
+Cafe,Beverages,False
+North Indian,Italian,False
+North Indian,Street Food,False
+Brazilian,Other,False
+Italian,Raw Meats,False
+Desserts,International,False
+Fast Food,Biryani,False
+Desserts,Street Food,False
+Fast Food,Street Food,False
+Chinese,Raw Meats,False
+Cafe,Cafe,True
+Chinese,Bakery,False
+North Indian,Raw Meats,False
+Continental,North Indian,False
+North Indian,Healthy Food,False
+Cafe,Seafood,False
+North Indian,North Indian,True
+Chinese,North Indian,False
+Italian,North Indian,False
+Street Food,South Indian,False
+North Indian,North Indian,True
+Bakery,Ice Cream,False
+Street Food,Street Food,True
+Mughlai,Continental,False
+Cafe,North Indian,False
+Fast Food,Fast Food,True
+American,Continental,False
+Chinese,Fast Food,False
+Pizza,Bakery,False
+Pizza,Cafe,False
+Bakery,Street Food,False
+Cafe,Kebab,False
+North Indian,South Indian,False
+Other,Goan,False
+Mughlai,Mughlai,True
+North Indian,North Indian,True
+North Indian,Japanese,False
+Chinese,Fast Food,False
+Bakery,North Indian,False
+Beverages,Other,False
+Chinese,Street Food,False
+North Indian,Chinese,False
+Cafe,Cafe,True
+Cafe,Burger,False
+North Indian,Raw Meats,False
+Chinese,European,False
+Cafe,Continental,False
+Fast Food,Beverages,False
+Japanese,Chinese,False
+South Indian,South Indian,True
+American,American,True
+Chinese,Fast Food,False
+Breakfast,Steak,False
+North Indian,Beverages,False
+Italian,North Indian,False
+Chinese,Beverages,False
+French,BBQ,False
+Cafe,Continental,False
+North Indian,Bakery,False
+South Indian,South Indian,True
+North Indian,Pizza,False
+Chinese,North Indian,False
+Chinese,Biryani,False
+North Indian,Mediterranean,False
+Chinese,Kerala,False
+Cafe,Chinese,False
+Italian,North Indian,False
+Bakery,Mughlai,False
+Continental,Finger Food,False
+North Indian,North Indian,True
+Chinese,Pizza,False
+Ice Cream,South Indian,False
+Ice Cream,Ice Cream,True
+Chinese,Healthy Food,False
+North Indian,Fast Food,False
+Bakery,Lebanese,False
+Lebanese,Italian,False
+Cafe,Cafe,True
+Cafe,North Indian,False
+Continental,Modern Indian,False
+Bakery,Bakery,True
+Burger,Biryani,False
+North Indian,Biryani,False
+Bakery,Street Food,False
+North Indian,Chinese,False
+North Indian,Cafe,False
+North Indian,Cafe,False
+American,BBQ,False
+Other,Chinese,False
+North Indian,North Indian,True
+Mithai,Ice Cream,False
+North Indian,North Indian,True
+North Indian,Burger,False
+North Indian,Cafe,False
+North Indian,Fast Food,False
+North Indian,Continental,False
+Bakery,North Indian,False
+BBQ,French,False
+North Indian,Cafe,False
+Sushi,Italian,False
+North Indian,Italian,False
+Mithai,Street Food,False
+North Indian,Chinese,False
+Mexican,BBQ,False
+Fast Food,North Indian,False
+Mithai,Cafe,False
+North Indian,Cafe,False
+Continental,Continental,True
+Chinese,North Indian,False
+Pizza,Pizza,True
+Bakery,Cafe,False
+South Indian,North Indian,False
+Beverages,Chinese,False
+Ice Cream,Street Food,False
+Bakery,Bakery,True
+South Indian,Chinese,False
+Pizza,Cafe,False
+Chinese,Lebanese,False
+Fast Food,Fast Food,True
+Continental,Street Food,False
+Italian,Mediterranean,False
+Desserts,Desserts,True
+Chinese,Beverages,False
+Desserts,Fast Food,False
+North Indian,Street Food,False
+Bakery,Tibetan,False
+South Indian,North Indian,False
+Other,Mediterranean,False
+North Indian,Mithai,False
+Continental,Pizza,False
+Mithai,Mithai,True
+Cafe,North Indian,False
+Fast Food,Street Food,False
+North Indian,Fast Food,False
+Bakery,Fast Food,False
+North Indian,Kerala,False
+Chinese,Cafe,False
+French,French,True
+North Indian,North Indian,True
+North Indian,North Indian,True
+North Indian,Street Food,False
+American,Fast Food,False
+North Indian,North Indian,True
+North Indian,Healthy Food,False
+Cafe,American,False
+North Indian,Ice Cream,False
+American,European,False
+North Indian,North Indian,True
+Chinese,Bakery,False
+North Indian,North Indian,True
+Kashmiri,Bakery,False
+Burger,BBQ,False
+Italian,American,False
+North Indian,Ice Cream,False
+Bakery,Kashmiri,False
+North Indian,Cafe,False
+North Indian,Street Food,False
+Mithai,Mithai,True
+North Indian,North Indian,True
+North Indian,Mithai,False
+South Indian,North Indian,False
+North Indian,Kashmiri,False
+South Indian,Chinese,False
+Continental,Continental,True
+Bakery,Fast Food,False
+Continental,Italian,False
+Cafe,Cafe,True
+American,Breakfast,False
+Bakery,Chinese,False
+Bakery,Chinese,False
+Other,Indian,False
+Beverages,Mithai,False
+British,European,False
+Beverages,Ice Cream,False
+North Indian,Bakery,False
+Fast Food,Fast Food,True
+Bakery,Mexican,False
+Continental,Fast Food,False
+North Indian,American,False
+Chinese,Thai,False
+South Indian,Raw Meats,False
+Fast Food,Chinese,False
+Cafe,North Indian,False
+Mithai,Street Food,False
+Fast Food,Mithai,False
+Desserts,BBQ,False
+Healthy Food,Tea,False
+Continental,North Indian,False
+Hyderabadi,Fast Food,False
+North Indian,North Indian,True
+Other,Thai,False
+Seafood,Other,False
+Burger,Cafe,False
+North Indian,Mughlai,False
+North Indian,North Indian,True
+North Indian,Cafe,False
+Other,Biryani,False
+Cafe,Continental,False
+North Indian,South Indian,False
+North Indian,Pizza,False
+Fast Food,Mughlai,False
+Fast Food,South Indian,False
+North Indian,Cafe,False
+Biryani,North Indian,False
+North Indian,North Indian,True
+Chinese,Bakery,False
+Chinese,North Indian,False
+North Indian,North Indian,True
+Bakery,Other,False
+American,Seafood,False
+North Indian,North Indian,True
+Other,Finger Food,False
+Other,Seafood,False
+North Indian,Continental,False
+North Indian,North Indian,True
+North Indian,Fast Food,False
+Pizza,Pizza,True
+North Indian,Italian,False
+North Indian,Street Food,False
+Bakery,South Indian,False
+Healthy Food,Desserts,False
+Thai,Continental,False
+North Indian,South Indian,False
+Steak,Indian,False
+Japanese,Breakfast,False
+Street Food,Beverages,False
+Fast Food,Cafe,False
+Cafe,Pizza,False
+North Indian,North Indian,True
+Cafe,Cafe,True
+North Indian,Italian,False
+South Indian,Chinese,False
+Italian,North Indian,False
+North Indian,Italian,False
+Desserts,Chinese,False
+Fast Food,South Indian,False
+North Indian,Fast Food,False
+Cafe,Cafe,True
+Desserts,Breakfast,False
+Beverages,Chinese,False
+Italian,North Indian,False
+Mexican,Japanese,False
+Mexican,Steak,False
+Mexican,BBQ,False
+Italian,Continental,False
+Chinese,North Indian,False
+Mughlai,North Indian,False
+Biryani,Fast Food,False
+Fast Food,Ice Cream,False
+Japanese,Mexican,False
+North Indian,Biryani,False
+Other,Chinese,False
+Mexican,Steak,False
+Bakery,Mithai,False
+North Indian,Raw Meats,False
+Japanese,American,False
+Cafe,Healthy Food,False
+Chinese,Mughlai,False
+Cafe,Mexican,False
+Street Food,Mithai,False
+North Indian,Finger Food,False
+Fast Food,Raw Meats,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Biryani,North Indian,False
+Pizza,Raw Meats,False
+Asian,Sushi,False
+Pizza,Mughlai,False
+Mughlai,Continental,False
+North Indian,American,False
+Italian,Mediterranean,False
+North Indian,North Indian,True
+North Indian,Goan,False
+North Indian,North Indian,True
+South Indian,Mithai,False
+North Indian,Finger Food,False
+North Indian,Chinese,False
+Chinese,Fast Food,False
+Beverages,Bakery,False
+Other,Asian,False
+Tibetan,Finger Food,False
+Continental,Continental,True
+Continental,Italian,False
+Fast Food,Street Food,False
+Fast Food,Chinese,False
+South Indian,Desserts,False
+North Indian,North Indian,True
+North Indian,Chinese,False
+Modern Indian,European,False
+Mughlai,Mughlai,True
+Burger,Bakery,False
+North Indian,North Indian,True
+North Indian,Cafe,False
+BBQ,American,False
+Chinese,North Indian,False
+Street Food,Street Food,True
+Biryani,Bakery,False
+Continental,Kerala,False
+Continental,Continental,True
+North Indian,South Indian,False
+Goan,Seafood,False
+Seafood,Other,False
+Continental,Fast Food,False
+Biryani,Mughlai,False
+North Indian,Street Food,False
+Chinese,Raw Meats,False
+North Indian,American,False
+Fast Food,Chinese,False
+North Indian,Fast Food,False
+Cafe,Finger Food,False
+Other,Cafe,False
+North Indian,Mithai,False
+Mughlai,Raw Meats,False
+North Indian,Chinese,False
+North Indian,Asian,False
+Continental,North Indian,False
+North Indian,Chinese,False
+Chinese,Ice Cream,False
+Bakery,South Indian,False
+Bakery,Bakery,True
+Fast Food,Burger,False
+Chinese,Chinese,True
+Indian,Desserts,False
+South Indian,North Indian,False
+North Indian,Italian,False
+Bakery,Ice Cream,False
+Fast Food,Fast Food,True
+Mughlai,Burger,False
+Street Food,Street Food,True
+Kerala,Kerala,True
+North Indian,Ice Cream,False
+North Indian,Healthy Food,False
+Raw Meats,Fast Food,False
+Chinese,BBQ,False
+Fast Food,Fast Food,True
+Cafe,Indian,False
+Bakery,Chinese,False
+Chinese,Fast Food,False
+North Indian,Street Food,False
+Fast Food,South Indian,False
+Fast Food,Continental,False
+Fast Food,Fast Food,True
+Bakery,Cafe,False
+North Indian,Bakery,False
+North Indian,Asian,False
+Cafe,Continental,False
+North Indian,Lebanese,False
+Cafe,Mexican,False
+Chinese,Raw Meats,False
+North Indian,Bakery,False
+Chinese,Fast Food,False
+North Indian,Bakery,False
+Italian,Italian,True
+Bakery,Bakery,True
+South Indian,Mughlai,False
+North Indian,North Indian,True
+North Indian,Desserts,False
+Fast Food,Mithai,False
+Chinese,North Indian,False
+Cafe,Cafe,True
+North Indian,Mithai,False
+North Indian,South Indian,False
+Fast Food,Burger,False
+Raw Meats,Beverages,False
+Biryani,European,False
+Fast Food,Fast Food,True
+Bakery,Desserts,False
+International,Mediterranean,False
+Mithai,Mithai,True
+North Indian,Ice Cream,False
+North Indian,Fast Food,False
+Finger Food,Continental,False
+North Indian,Continental,False
+North Indian,North Indian,True
+North Indian,Bakery,False
+North Indian,North Indian,True
+Biryani,Pizza,False
+Bakery,Fast Food,False
+Burger,Bakery,False
+North Indian,Cafe,False
+Chinese,Continental,False
+North Indian,North Indian,True
+American,BBQ,False
+Mithai,Fast Food,False
+Japanese,American,False
+Continental,European,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Mughlai,North Indian,False
+Fast Food,Fast Food,True
+North Indian,Finger Food,False
+European,Other,False
+Healthy Food,Cafe,False
+Mithai,Bakery,False
+American,Breakfast,False
+American,Breakfast,False
+Mughlai,South Indian,False
+Street Food,Bakery,False
+North Indian,North Indian,True
+American,Sushi,False
+Raw Meats,Bakery,False
+Cafe,Other,False
+North Indian,Continental,False
+Bakery,Chinese,False
+North Indian,Chinese,False
+North Indian,Street Food,False
+North Indian,North Indian,True
+Chinese,Mughlai,False
+Bakery,Raw Meats,False
+Bakery,Bakery,True
+Fast Food,Chinese,False
+North Indian,Pizza,False
+Chinese,Raw Meats,False
+Desserts,Fast Food,False
+Chinese,Chinese,True
+Bakery,Mithai,False
+Other,Other,True
+Brazilian,Brazilian,True
+North Indian,Beverages,False
+North Indian,Chinese,False
+Other,North Indian,False
+Fast Food,Fast Food,True
+Bakery,Bakery,True
+Bakery,Bakery,True
+Burger,Fast Food,False
+South Indian,Other,False
+North Indian,North Indian,True
+Other,South Indian,False
+North Indian,North Indian,True
+Fast Food,Street Food,False
+North Indian,Italian,False
+Cafe,Ice Cream,False
+North Indian,North Indian,True
+Mughlai,Hyderabadi,False
+Fast Food,North Indian,False
+European,Continental,False
+European,Continental,False
+Cafe,Cafe,True
+Mexican,Breakfast,False
+Fast Food,Mithai,False
+Cafe,Chinese,False
+Fast Food,Raw Meats,False
+Mexican,North Indian,False
+Cafe,North Indian,False
+Street Food,South Indian,False
+North Indian,Italian,False
+Chinese,Pizza,False
+North Indian,Continental,False
+North Indian,Pizza,False
+Other,Kebab,False
+Chinese,Raw Meats,False
+Mithai,Mithai,True
+Cafe,Cafe,True
+Chinese,Fast Food,False
+American,Indian,False
+Mithai,Mithai,True
+North Indian,North Indian,True
+North Indian,Italian,False
+Chinese,Finger Food,False
+Fast Food,Asian,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+North Indian,Fast Food,False
+North Indian,Bakery,False
+Street Food,Chinese,False
+North Indian,North Indian,True
+North Indian,Pizza,False
+South Indian,South Indian,True
+Mithai,Juices,False
+North Indian,North Indian,True
+North Indian,Mughlai,False
+North Indian,Biryani,False
+Continental,Continental,True
+Pizza,Chinese,False
+Mughlai,North Indian,False
+Indian,British,False
+Brazilian,International,False
+South Indian,Fast Food,False
+Street Food,Mithai,False
+North Indian,Chinese,False
+Beverages,Mithai,False
+Beverages,Chinese,False
+Cafe,Cafe,True
+Fast Food,Street Food,False
+Fast Food,North Indian,False
+Cafe,Healthy Food,False
+North Indian,Finger Food,False
+Chinese,Burger,False
+South Indian,Fast Food,False
+Pizza,Pizza,True
+Cafe,North Indian,False
+Bakery,Desserts,False
+Finger Food,Seafood,False
+Pizza,Pizza,True
+Mithai,Street Food,False
+Continental,Continental,True
+North Indian,North Indian,True
+Fast Food,Desserts,False
+North Indian,Healthy Food,False
+North Indian,Street Food,False
+South Indian,Ice Cream,False
+American,Asian,False
+Fast Food,Street Food,False
+Street Food,North Indian,False
+American,Breakfast,False
+Cafe,Cafe,True
+Italian,Sushi,False
+Italian,Japanese,False
+Bakery,Fast Food,False
+Mithai,Street Food,False
+Fast Food,Pizza,False
+Bakery,Bakery,True
+Italian,Japanese,False
+Breakfast,Asian,False
+Steak,Indian,False
+Cafe,Cafe,True
+North Indian,Ice Cream,False
+Chinese,Chinese,True
+Italian,North Indian,False
+Mediterranean,Japanese,False
+Juices,Brazilian,False
+Lebanese,Chinese,False
+Lebanese,Lebanese,True
+North Indian,Fast Food,False
+Cafe,Cafe,True
+North Indian,Bakery,False
+Beverages,Beverages,True
+Mithai,Bakery,False
+Chinese,Continental,False
+Mithai,Ice Cream,False
+Bakery,Cafe,False
+Cafe,North Indian,False
+North Indian,Pizza,False
+Street Food,Beverages,False
+Fast Food,Kashmiri,False
+Fast Food,Juices,False
+Finger Food,Seafood,False
+South Indian,American,False
+Fast Food,Bakery,False
+North Indian,North Indian,True
+Desserts,Bakery,False
+North Indian,Raw Meats,False
+Fast Food,Fast Food,True
+Mughlai,Cafe,False
+Fast Food,Beverages,False
+American,Cafe,False
+Japanese,Breakfast,False
+Italian,Biryani,False
+Cafe,Breakfast,False
+Cafe,Desserts,False
+Bakery,Mithai,False
+Chinese,North Indian,False
+Street Food,Mithai,False
+North Indian,Bakery,False
+Kerala,Kerala,True
+North Indian,North Indian,True
+Fast Food,Mithai,False
+North Indian,North Indian,True
+Cafe,Cafe,True
+Mexican,Burger,False
+North Indian,Raw Meats,False
+North Indian,Raw Meats,False
+South Indian,Biryani,False
+Other,Other,True
+Finger Food,Finger Food,True
+Thai,Indian,False
+Ice Cream,Fast Food,False
+Fast Food,Burger,False
+Bakery,North Indian,False
+North Indian,Biryani,False
+Other,Finger Food,False
+Fast Food,Ice Cream,False
+Mughlai,Mexican,False
+Italian,North Indian,False
+Cafe,Breakfast,False
+North Indian,Bakery,False
+North Indian,North Indian,True
+Cafe,Cafe,True
+Steak,Finger Food,False
+North Indian,Street Food,False
+North Indian,Finger Food,False
+Biryani,Mithai,False
+North Indian,Pizza,False
+Asian,North Indian,False
+Bakery,North Indian,False
+Continental,American,False
+Cafe,South Indian,False
+Fast Food,Beverages,False
+American,Burger,False
+North Indian,North Indian,True
+Continental,European,False
+North Indian,North Indian,True
+North Indian,Chinese,False
+Chinese,Cafe,False
+Ice Cream,Ice Cream,True
+North Indian,Cafe,False
+Fast Food,American,False
+Chinese,North Indian,False
+North Indian,North Indian,True
+Fast Food,Cafe,False
+Cafe,Cafe,True
+South Indian,Goan,False
+Mithai,Bakery,False
+North Indian,North Indian,True
+Raw Meats,South Indian,False
+North Indian,Continental,False
+North Indian,Continental,False
+Fast Food,Biryani,False
+Cafe,Continental,False
+Cafe,Cafe,True
+Mithai,Mithai,True
+Asian,Cafe,False
+Fast Food,Bakery,False
+Italian,North Indian,False
+South Indian,North Indian,False
+North Indian,Street Food,False
+Italian,North Indian,False
+South Indian,Chinese,False
+South Indian,American,False
+North Indian,North Indian,True
+Chinese,North Indian,False
+Bakery,Pizza,False
+Burger,Breakfast,False
+Desserts,Desserts,True
+Mithai,Mithai,True
+Modern Indian,Mexican,False
+Pizza,Continental,False
+Raw Meats,Street Food,False
+North Indian,Bakery,False
+Biryani,North Indian,False
+North Indian,Continental,False
+Mithai,North Indian,False
+Bakery,Chinese,False
+Street Food,Beverages,False
+Fast Food,Fast Food,True
+European,European,True
+American,French,False
+Fast Food,Mithai,False
+American,Fast Food,False
+North Indian,South Indian,False
+Mithai,Street Food,False
+North Indian,Continental,False
+Ice Cream,Ice Cream,True
+North Indian,Bakery,False
+North Indian,Pizza,False
+Chinese,Burger,False
+Kebab,Kebab,True
+North Indian,Fast Food,False
+North Indian,North Indian,True
+Bakery,Bakery,True
+Continental,North Indian,False
+American,Thai,False
+Other,Italian,False
+Chinese,Cafe,False
+Chinese,North Indian,False
+South Indian,South Indian,True
+Italian,European,False
+North Indian,Bakery,False
+Mughlai,Mexican,False
+Fast Food,Ice Cream,False
+Cafe,North Indian,False
+Continental,European,False
+Street Food,Street Food,True
+Beverages,Mithai,False
+Cafe,Continental,False
+American,Burger,False
+Fast Food,Ice Cream,False
+Street Food,Ice Cream,False
+Other,Chinese,False
+Biryani,Mughlai,False
+American,BBQ,False
+North Indian,Mughlai,False
+South Indian,Desserts,False
+Fast Food,Street Food,False
+North Indian,North Indian,True
+South Indian,Chinese,False
+North Indian,Fast Food,False
+Healthy Food,Healthy Food,True
+North Indian,Street Food,False
+Chinese,French,False
+Other,Breakfast,False
+North Indian,Pizza,False
+Chinese,Ice Cream,False
+Fast Food,Fast Food,True
+Cafe,Cafe,True
+Chinese,North Indian,False
+Street Food,Ice Cream,False
+Continental,Continental,True
+Chinese,North Indian,False
+Fast Food,North Indian,False
+North Indian,Cafe,False
+Chinese,Biryani,False
+Bakery,Bakery,True
+Bakery,Mithai,False
+Mughlai,Italian,False
+Chinese,Chinese,True
+Fast Food,Bakery,False
+North Indian,Bakery,False
+Chinese,Fast Food,False
+Italian,Indian,False
+North Indian,North Indian,True
+North Indian,Beverages,False
+Mithai,Street Food,False
+Ice Cream,Ice Cream,True
+Kebab,Kebab,True
+North Indian,North Indian,True
+Chinese,North Indian,False
+North Indian,Italian,False
+Fast Food,Biryani,False
+Pizza,North Indian,False
+Other,Finger Food,False
+Cafe,Continental,False
+South Indian,Bakery,False
+Fast Food,Street Food,False
+North Indian,Mughlai,False
+Indian,Thai,False
+Mithai,Street Food,False
+North Indian,Cafe,False
+Mughlai,Hyderabadi,False
+North Indian,North Indian,True
+Raw Meats,Bakery,False
+Chinese,Fast Food,False
+Chinese,North Indian,False
+Street Food,North Indian,False
+Cafe,Thai,False
+North Indian,American,False
+Fast Food,Street Food,False
+South Indian,Italian,False
+North Indian,Bakery,False
+North Indian,Biryani,False
+North Indian,Ice Cream,False
+Mughlai,North Indian,False
+Street Food,Pizza,False
+South Indian,Bakery,False
+Indian,British,False
+North Indian,Cafe,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Bakery,Kashmiri,False
+North Indian,Beverages,False
+Raw Meats,Mughlai,False
+North Indian,South Indian,False
+Brazilian,Brazilian,True
+Other,South Indian,False
+North Indian,Cafe,False
+Bakery,North Indian,False
+Cafe,American,False
+North Indian,Fast Food,False
+Mediterranean,Italian,False
+Chinese,Chinese,True
+Bakery,Kerala,False
+North Indian,Beverages,False
+North Indian,Continental,False
+Bakery,Chinese,False
+North Indian,North Indian,True
+Mithai,Fast Food,False
+Ice Cream,Lebanese,False
+American,Other,False
+Desserts,Desserts,True
+Ice Cream,Bakery,False
+American,Thai,False
+Mughlai,North Indian,False
+Pizza,Pizza,True
+Biryani,Biryani,True
+Asian,Japanese,False
+American,Burger,False
+Cafe,Cafe,True
+North Indian,Mughlai,False
+North Indian,Italian,False
+North Indian,Cafe,False
+South Indian,Mithai,False
+Bakery,Continental,False
+North Indian,Pizza,False
+Bakery,Bakery,True
+North Indian,Continental,False
+North Indian,Italian,False
+Street Food,Modern Indian,False
+Desserts,South Indian,False
+American,Steak,False
+Continental,Asian,False
+North Indian,American,False
+North Indian,Bakery,False
+North Indian,North Indian,True
+Biryani,Pizza,False
+Ice Cream,Raw Meats,False
+Thai,Finger Food,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Mithai,Desserts,False
+Fast Food,Chinese,False
+North Indian,Street Food,False
+Bakery,Bakery,True
+Pizza,Pizza,True
+South Indian,North Indian,False
+Raw Meats,Street Food,False
+North Indian,Japanese,False
+North Indian,North Indian,True
+Cafe,Cafe,True
+Bakery,Bakery,True
+Chinese,Sushi,False
+North Indian,Japanese,False
+Bakery,Desserts,False
+North Indian,Bakery,False
+Thai,Continental,False
+Chinese,Fast Food,False
+Bakery,Mithai,False
+Bakery,Chinese,False
+North Indian,Cafe,False
+North Indian,Bakery,False
+American,Biryani,False
+Bakery,Street Food,False
+North Indian,North Indian,True
+Pizza,North Indian,False
+Italian,Indian,False
+Sushi,Burger,False
+Cafe,Bakery,False
+Chinese,North Indian,False
+North Indian,Pizza,False
+Chinese,Asian,False
+Healthy Food,Burger,False
+Cafe,North Indian,False
+North Indian,Continental,False
+Chinese,BBQ,False
+North Indian,Pizza,False
+Fast Food,Biryani,False
+North Indian,North Indian,True
+Burger,Seafood,False
+Chinese,Chinese,True
+South Indian,North Indian,False
+Continental,Other,False
+Chinese,Fast Food,False
+Fast Food,Street Food,False
+North Indian,Chinese,False
+North Indian,Beverages,False
+North Indian,North Indian,True
+Desserts,Fast Food,False
+Bengali,Chinese,False
+North Indian,Continental,False
+Biryani,Fast Food,False
+Bakery,Ice Cream,False
+North Indian,Bakery,False
+Bakery,Bakery,True
+Street Food,Street Food,True
+North Indian,Continental,False
+North Indian,North Indian,True
+Burger,Cafe,False
+North Indian,Fast Food,False
+Mithai,Street Food,False
+Pizza,Cafe,False
+North Indian,Fast Food,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+American,Fast Food,False
+South Indian,Pizza,False
+Fast Food,Chinese,False
+Street Food,Mithai,False
+Continental,Healthy Food,False
+Mexican,Asian,False
+Fast Food,Other,False
+Asian,Mexican,False
+Other,Other,True
+Raw Meats,Chinese,False
+North Indian,Biryani,False
+North Indian,Pizza,False
+Pizza,North Indian,False
+Bakery,Chinese,False
+Italian,Goan,False
+North Indian,Chinese,False
+North Indian,Fast Food,False
+North Indian,Raw Meats,False
+North Indian,Seafood,False
+North Indian,Italian,False
+North Indian,Continental,False
+North Indian,North Indian,True
+Italian,North Indian,False
+Mughlai,North Indian,False
+Cafe,Pizza,False
+North Indian,South Indian,False
+North Indian,Other,False
+Bakery,Ice Cream,False
+Lebanese,Continental,False
+North Indian,Fast Food,False
+Cafe,Pizza,False
+North Indian,North Indian,True
+Continental,Finger Food,False
+North Indian,North Indian,True
+North Indian,Bakery,False
+North Indian,Mughlai,False
+Cafe,Pizza,False
+Fast Food,Beverages,False
+Chinese,Desserts,False
+Chinese,Japanese,False
+North Indian,Mithai,False
+Raw Meats,Raw Meats,True
+Cafe,Cafe,True
+Pizza,Fast Food,False
+Cafe,Mughlai,False
+Tibetan,Healthy Food,False
+North Indian,South Indian,False
+Other,Burger,False
+North Indian,North Indian,True
+Continental,North Indian,False
+Ice Cream,Bakery,False
+Asian,North Indian,False
+North Indian,Street Food,False
+Healthy Food,Fast Food,False
+Mexican,Mexican,True
+Biryani,Fast Food,False
+Cafe,Biryani,False
+Chinese,Continental,False
+Chinese,American,False
+Street Food,Ice Cream,False
+Chinese,North Indian,False
+Healthy Food,North Indian,False
+North Indian,Street Food,False
+Japanese,North Indian,False
+Street Food,Mithai,False
+Fast Food,Bakery,False
+North Indian,Street Food,False
+North Indian,North Indian,True
+American,Breakfast,False
+Chinese,Cafe,False
+BBQ,Breakfast,False
+North Indian,Chinese,False
+Mexican,Asian,False
+North Indian,Chinese,False
+Cafe,Cafe,True
+North Indian,Raw Meats,False
+Ice Cream,Street Food,False
+Cafe,Beverages,False
+Ice Cream,Ice Cream,True
+Bakery,Street Food,False
+Cafe,Kebab,False
+Seafood,BBQ,False
+Chinese,Chinese,True
+Bakery,Bakery,True
+Bakery,Fast Food,False
+Chinese,Bakery,False
+Mithai,Bakery,False
+Italian,Italian,True
+North Indian,Mughlai,False
+Mediterranean,Continental,False
+South Indian,Fast Food,False
+Fast Food,Bakery,False
+North Indian,Bengali,False
+North Indian,Mediterranean,False
+Street Food,Mithai,False
+Cafe,Beverages,False
+North Indian,North Indian,True
+American,Other,False
+Asian,Modern Indian,False
+North Indian,North Indian,True
+Pizza,North Indian,False
+North Indian,Beverages,False
+North Indian,North Indian,True
+Continental,North Indian,False
+Fast Food,Pizza,False
+Mughlai,Raw Meats,False
+Chinese,Mithai,False
+Mithai,Fast Food,False
+Chinese,North Indian,False
+Fast Food,South Indian,False
+Bakery,Ice Cream,False
+Chinese,Fast Food,False
+North Indian,Mughlai,False
+American,Indian,False
+BBQ,American,False
+Street Food,Mithai,False
+Fast Food,Mughlai,False
+Chinese,Cafe,False
+Mediterranean,Modern Indian,False
+American,Sushi,False
+Chinese,North Indian,False
+Desserts,Thai,False
+Desserts,South Indian,False
+North Indian,Hyderabadi,False
+Mithai,Kashmiri,False
+North Indian,Mithai,False
+North Indian,Chinese,False
+European,Breakfast,False
+Chinese,Continental,False
+Ice Cream,North Indian,False
+North Indian,Raw Meats,False
+North Indian,North Indian,True
+Fast Food,Chinese,False
+Other,Other,True
+Mughlai,North Indian,False
+North Indian,Italian,False
+Raw Meats,Chinese,False
+Mithai,Mithai,True
+Fast Food,Bakery,False
+Other,Street Food,False
+Raw Meats,Bakery,False
+Street Food,Desserts,False
+Chinese,North Indian,False
+North Indian,Continental,False
+Japanese,Japanese,True
+Japanese,European,False
+Bakery,Fast Food,False
+Mexican,BBQ,False
+Chinese,Chinese,True
+Pizza,Chinese,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+Chinese,Chinese,True
+Fast Food,Tibetan,False
+Desserts,Indian,False
+North Indian,Italian,False
+North Indian,Bakery,False
+North Indian,Chinese,False
+Tea,Biryani,False
+Other,British,False
+Fast Food,Fast Food,True
+North Indian,Mithai,False
+North Indian,Bakery,False
+North Indian,North Indian,True
+American,BBQ,False
+Bakery,Cafe,False
+Fast Food,Ice Cream,False
+North Indian,Healthy Food,False
+North Indian,Mughlai,False
+Cafe,Burger,False
+Hyderabadi,North Indian,False
+North Indian,Other,False
+Desserts,Street Food,False
+Pizza,North Indian,False
+Street Food,Street Food,True
+Bakery,Mithai,False
+North Indian,Beverages,False
+Cafe,Mithai,False
+Italian,Healthy Food,False
+North Indian,Mithai,False
+Street Food,North Indian,False
+Chinese,European,False
+North Indian,Fast Food,False
+Chinese,Pizza,False
+Continental,Italian,False
+Asian,Fast Food,False
+Chinese,North Indian,False
+Desserts,Street Food,False
+North Indian,North Indian,True
+North Indian,North Indian,True
+North Indian,Pizza,False
+North Indian,Street Food,False
+North Indian,Cafe,False
+American,Seafood,False
+North Indian,Bakery,False
+Mithai,Ice Cream,False
+South Indian,Fast Food,False
+North Indian,Continental,False
+Bakery,Ice Cream,False
+Seafood,International,False
+Pizza,Japanese,False
+Burger,BBQ,False
+North Indian,North Indian,True
+Bakery,Fast Food,False
+Asian,Breakfast,False
+Goan,Continental,False
+North Indian,South Indian,False
+Bakery,Mithai,False
+Italian,North Indian,False
+Finger Food,Modern Indian,False
